@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificates - Guru Lingappa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Guru Lingappa</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="certificates.html" class="nav-link active">Certificates</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Certificates Section -->
+    <section class="certificates-section">
+        <div class="container">
+            <h1 class="section-title">My Certificates</h1>
+            <p class="section-subtitle">Credentials and achievements in my professional journey</p>
+
+            <div class="certificates-grid">
+                <!-- Certificate 1 -->
+                <div class="certificate-card" data-certificate="cert1">
+                    <div class="certificate-image">
+                        <img src="./Images/UI UX certificate.jpg" alt="Certificate 1">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>View Certificate</span>
+                        </div>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>UI/UX Design Mastery</h3>
+                        <p class="certificate-issuer">Coursera</p>
+                        <p class="certificate-date">2024</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 2 -->
+                <div class="certificate-card" data-certificate="cert2">
+                    <div class="certificate-image">
+                        <img src="./Images/Python Certificate.png" alt="Certificate 2">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>View Certificate</span>
+                        </div>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>Python essentials</h3>
+                        <p class="certificate-issuer">Cisco</p>
+                        <p class="certificate-date">2025</p>
+                    </div>
+                </div>
+                <!-- Certificate 3 -->
+                <div class="certificate-card" data-certificate="cert2">
+                    <div class="certificate-image">
+                        <img src="./Images/AIML crtfct.png" alt="Certificate 2">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>View Certificate</span>
+                        </div>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>Artificial Intelligence and Machine Learning</h3>
+                        <p class="certificate-issuer">AICTE-AWS</p>
+                        <p class="certificate-date">2023</p>
+                    </div>
+                </div>
+
+                
+
+                <!-- Certificate 4 -->
+                <div class="certificate-card" data-certificate="cert4">
+                    <div class="certificate-image">
+                        <img src="./Images/English crtft.png" alt="Certificate 4">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>View Certificate</span>
+                        </div>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>English For Career Development</h3>
+                        <p class="certificate-issuer">Coursera</p>
+                        <p class="certificate-date">2024</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 5 -->
+                <div class="certificate-card" data-certificate="cert5">
+                    <div class="certificate-image">
+                        <img src="./Images/Web  Certificate.png" alt="Certificate 5">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>View Certificate</span>
+                        </div>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>Full Stack Web Development</h3>
+                        <p class="certificate-issuer">Eduskills</p>
+                        <p class="certificate-date">2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificate 6 -->
+                <div class="certificate-card" data-certificate="cert6">
+                    <div class="certificate-image">
+                        <img src="./Images/SIH crtft.png" alt="Certificate 6">
+                        <div class="certificate-overlay">
+                            <i class="fas fa-eye"></i>
+                            <span>View Certificate</span>
+                        </div>
+                    </div>
+                    <div class="certificate-content">
+                        <h3>Smart India Hackathon 2024</h3>
+                        <p class="certificate-issuer">GITAM University</p>
+                        <p class="certificate-date">2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificate Modal -->
+    <div class="certificate-modal" id="certificateModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img src="" alt="Certificate" id="modalCertificateImage">
+            <div class="modal-certificate-info">
+                <h3 id="modalCertificateTitle"></h3>
+                <p class="certificate-issuer" id="modalCertificateIssuer"></p>
+                <p id="modalCertificateDate"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
